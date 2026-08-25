@@ -79,6 +79,7 @@ import * as CdpPageView from 'src/components/basic/content-sdk/CdpPageView';
 import * as ContentBlock from 'src/components/basic/content-block/ContentBlock';
 import * as Container from 'src/components/basic/container/Container';
 import * as ColumnSplitter from 'src/components/basic/column-splitter/ColumnSplitter';
+import { withVariantIdExports } from 'src/lib/with-variant-id-exports';
 
 export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['BYOCWrapper', BYOCServerWrapper],
@@ -160,4 +161,4 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['ColumnSplitter', { ...ColumnSplitter }],
 ]);
 
-export default componentMap;
+export default withVariantIdExports(componentMap);

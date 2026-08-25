@@ -41,6 +41,7 @@ import * as Navigation from 'src/components/basic/navigation/Navigation';
 import * as SitecoreStyles from 'src/components/basic/content-sdk/SitecoreStyles';
 import * as CdpPageView from 'src/components/basic/content-sdk/CdpPageView';
 import * as ContentBlock from 'src/components/basic/content-block/ContentBlock';
+import { withVariantIdExports } from 'src/lib/with-variant-id-exports';
 
 export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['BYOCWrapper', BYOCClientWrapper],
@@ -85,4 +86,4 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['ContentBlock', { ...ContentBlock }],
 ]);
 
-export default componentMap;
+export default withVariantIdExports(componentMap);
