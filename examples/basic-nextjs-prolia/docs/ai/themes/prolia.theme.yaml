@@ -1,0 +1,126 @@
+# Client Brand Theme — Prolia
+# Extracted from https://www.prolia.com/ plus the user full-page screenshot.
+# Logo hex values taken from the live SVG. Footer hex from computed styles.
+
+client:
+  name: "Prolia"
+  sourceUrl: "https://www.prolia.com/"
+  extractedAt: "2026-08-21T20:36:00Z"
+  extractedBy: "cursor"
+
+colors:
+  primary: "#54B948"
+  primaryForeground: "#ffffff"
+  secondary: "#004A64"
+  secondaryForeground: "#ffffff"
+  accent: "#0063C3"
+  accentForeground: "#ffffff"
+  background: "#ffffff"
+  foreground: "#333333"
+  muted: "#EAF6E3"
+  mutedForeground: "#717073"
+  headerBackground: "#ffffff"
+  headerForeground: "#004A64"
+  footerBackground: "#01435E"
+  footerForeground: "#ffffff"
+  border: "#D8DCE0"
+  ring: "#54B948"
+  extra:
+    - { name: "logoBlue", value: "#0096D6" }
+    - { name: "bodyGray", value: "#717073" }
+    - { name: "isiYellow", value: "#F6E59B" }
+    - { name: "promoMint", value: "#D8EFC8" }
+    - { name: "statsBar", value: "#F3F4F6" }
+
+typography:
+  headingFamily: "'Barlow', sans-serif"
+  headingWeight: "700"
+  bodyFamily: "'Barlow', sans-serif"
+  bodyWeight: "500"
+  monoFamily: "ui-monospace, monospace"
+  googleFontsUrl: "https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap"
+  scale:
+    hero: "2.75rem"
+    h1: "2.25rem"
+    h2: "1.875rem"
+    h3: "1.25rem"
+    body: "1rem"
+    small: "0.875rem"
+  headingTransform: "none"
+  letterSpacing: "normal"
+  lineHeight: "relaxed"
+
+spacing:
+  density: "normal"
+  sectionGap: "4rem"
+  containerMaxWidth: "1140px"
+  containerPadding: "1.5rem"
+
+shape:
+  borderRadius: "0.25rem"
+  buttonRadius: "2rem"
+  cardRadius: "0"
+  imageRadius: "0"
+  shadowStyle: "none"
+  borderStyle: "subtle"
+
+tone:
+  overall: "corporate"
+  colorMode: "light"
+  contrast: "high"
+  imagery: "photography"
+  heroStyle: "full-bleed-image"
+  cardStyle: "flat"
+  navStyle: "solid-bar"
+
+tailwind:
+  colors:
+    brand:
+      primary: "#54B948"
+      secondary: "#004A64"
+      accent: "#0063C3"
+  fontFamily:
+    heading: ["Barlow", "sans-serif"]
+    body: ["Barlow", "sans-serif"]
+  borderRadius:
+    DEFAULT: "0.25rem"
+    button: "2rem"
+    card: "0"
+
+cssVariables: |
+  :root {
+    --brand-primary: #54B948;
+    --brand-primary-foreground: #ffffff;
+    --brand-secondary: #004A64;
+    --brand-secondary-foreground: #ffffff;
+    --brand-accent: #0063C3;
+    --brand-accent-foreground: #ffffff;
+    --brand-bg: #ffffff;
+    --brand-fg: #333333;
+    --brand-muted: #EAF6E3;
+    --brand-muted-fg: #717073;
+    --brand-header-bg: #ffffff;
+    --brand-header-fg: #004A64;
+    --brand-footer-bg: #01435E;
+    --brand-footer-fg: #ffffff;
+    --brand-border: #D8DCE0;
+    --brand-ring: #54B948;
+    --brand-heading-font: 'Barlow', sans-serif;
+    --brand-body-font: 'Barlow', sans-serif;
+    --brand-radius: 0.25rem;
+    --brand-button-radius: 2rem;
+    --brand-card-radius: 0;
+  }
+
+extraction:
+  confidence: "high"
+  method: "playwright-full"
+  notes:
+    - "Logo SVG supplies exact brand greens/teals: Prolia green #54B948, dark teal #004A64, logo blue #0096D6."
+    - "Footer computed style is #01435E (near #004A64). Body text computed #717073 (Barlow-Medium)."
+    - "Site webfont is Barlow (Barlow-Medium / Barlow-Bold). Using Google Fonts Barlow as the demo substitute."
+    - "Playwright computed primary button as Bootstrap gray — ignored. Visual CTAs are pill-shaped #54B948; HCP buttons use Amgen blue #0063C3."
+    - "Hero is full-bleed photography with right-aligned white overlay, not a transparent nav overlay. Header is a solid white bar above the hero."
+    - "Buttons on the live site are pills (~2rem radius). Cards are flat (0 radius, no shadow). Feature images are circular — that is a variant concern, not a global image radius."
+    - "Scraper viewport did not capture the full page (cards, copay, footer). Below-fold sections come from the user full-page screenshot."
+    - "Audience strap and CTAs use uppercase; hero headline is sentence case with a bold second clause."
