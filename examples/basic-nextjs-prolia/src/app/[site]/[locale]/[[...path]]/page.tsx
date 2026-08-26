@@ -12,6 +12,11 @@ import Providers from "src/Providers";
 import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { getBaseUrl } from "lib/utils";
+import {
+  asVisitorPreview,
+  getPreviewDataFromSearchParams,
+  stripEditingMetadata,
+} from "lib/preview-query";
 
 type PageProps = {
   params: Promise<{
@@ -20,18 +25,25 @@ type PageProps = {
     path?: string[];
     [key: string]: string | string[] | undefined;
   }>;
+  searchParams?: Promise<Record<string, string | string[] | undefined>>;
 };
 
-export default async function Page({ params }: PageProps) {
+export default async function Page({ params, searchParams }: PageProps) {
   const { site, locale, path } = await params;
+  const query = (await searchParams) ?? {};
   const draft = await draftMode();
+  const previewFromQuery = getPreviewDataFromSearchParams(query);
 
   // Set site and locale to be available in src/i18n/request.ts for fetching the dictionary
   setRequestLocale(`${site}_${locale}`);
 
   // Fetch the page data from Sitecore
   let page;
-  if (draft.isEnabled) {
+  if (previewFromQuery) {
+    // Pages Preview opens /?site=&itemId=&mode=preview. Unpublished pages
+    // fall back to editor layout inside client.getPreview.
+    page = await client.getPreview(previewFromQuery).catch(() => null);
+  } else if (draft.isEnabled) {
     const headers = await nextHeaders();
     const previewData = client.getPreviewData(headers);
     if (isDesignLibraryPreviewData(previewData)) {
@@ -48,12 +60,21 @@ export default async function Page({ params }: PageProps) {
     notFound();
   }
 
+  // Preview tab must not keep editor empty-field chrome ("[No text in field]").
+  if (previewFromQuery?.mode === "preview") {
+    page = asVisitorPreview(page);
+  }
+
   // Fetch the component data from Sitecore (Likely will be deprecated)
   const componentProps = await client.getComponentData(
     page.layout,
     {},
     components,
   );
+
+  if (previewFromQuery?.mode === "preview") {
+    stripEditingMetadata(componentProps);
+  }
 
   return (
     <NextIntlClientProvider>
