@@ -14,7 +14,6 @@ import { setRequestLocale } from "next-intl/server";
 import { getBaseUrl } from "lib/utils";
 import {
   asVisitorPreview,
-  getDraftPreviewFallback,
   getPreviewDataFromSearchParams,
   stripEditingMetadata,
 } from "lib/preview-query";
@@ -41,13 +40,9 @@ export default async function Page({ params, searchParams }: PageProps) {
   // Fetch the page data from Sitecore
   let page;
   if (previewFromQuery) {
-    // Pages Preview button opens /?site=&itemId=&mode=preview (not /api/editing/render)
+    // Pages Preview opens /?site=&itemId=&mode=preview. Unpublished pages
+    // fall back to editor layout inside client.getPreview.
     page = await client.getPreview(previewFromQuery).catch(() => null);
-    if (!page && previewFromQuery.mode === "preview") {
-      page = await client
-        .getPreview(getDraftPreviewFallback(previewFromQuery))
-        .catch(() => null);
-    }
   } else if (draft.isEnabled) {
     const headers = await nextHeaders();
     const previewData = client.getPreviewData(headers);

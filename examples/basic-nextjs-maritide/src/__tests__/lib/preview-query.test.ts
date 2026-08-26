@@ -1,5 +1,6 @@
 import type { Page } from '@sitecore-content-sdk/nextjs';
 import {
+  applyDraftPreviewFallback,
   asVisitorPreview,
   getDraftPreviewFallback,
   getPreviewDataFromSearchParams,
@@ -137,6 +138,53 @@ describe('getPreviewDataFromSearchParams', () => {
         }
       ).fields.Title.metadata
     ).toEqual({ fieldId: 'title' });
+  });
+
+  it('retries unpublished preview against the editor layout', async () => {
+    const preview = {
+      site: 'maritide',
+      itemId: '1db6a9b5-a520-4b26-a856-d2bb30ce4aae',
+      language: 'en',
+      mode: 'preview' as const,
+      previewTime: '2026-08-25T00:00:00Z',
+    };
+    const fetchPreview = jest.fn(async (data?: { mode: string; previewTime?: string }) => {
+      if (data?.mode === 'edit' && !data.previewTime) {
+        return { id: 'draft' };
+      }
+      return null;
+    });
+
+    await expect(applyDraftPreviewFallback(preview, fetchPreview)).resolves.toEqual({
+      id: 'draft',
+    });
+    expect(fetchPreview).toHaveBeenCalledTimes(2);
+    expect(fetchPreview).toHaveBeenLastCalledWith({
+      site: 'maritide',
+      itemId: '1db6a9b5-a520-4b26-a856-d2bb30ce4aae',
+      language: 'en',
+      mode: 'edit',
+    });
+  });
+
+  it('retries when the first preview fetch throws', async () => {
+    const fetchPreview = jest
+      .fn()
+      .mockRejectedValueOnce(new Error('no published route'))
+      .mockResolvedValueOnce({ id: 'draft' });
+
+    await expect(
+      applyDraftPreviewFallback(
+        {
+          site: 'maritide',
+          itemId: 'home',
+          language: 'en',
+          mode: 'preview',
+          previewTime: '2026-08-25T00:00:00Z',
+        },
+        fetchPreview
+      )
+    ).resolves.toEqual({ id: 'draft' });
   });
 
   it('returns null when mode or item id is missing', () => {

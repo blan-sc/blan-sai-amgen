@@ -74,6 +74,41 @@ export const getDraftPreviewFallback = (
   };
 };
 
+export type DraftPreviewRequest = {
+  mode: string;
+  previewTime?: string;
+} & Record<string, unknown>;
+
+/**
+ * Pages Preview (mode=preview + previewTime) reads published Edge data.
+ * Unpublished demo pages return no route, and XM Cloud PreviewProxy then
+ * replies 403 "Preview content is not found or access is denied" before
+ * page.tsx can recover. Retry the current editor layout (mode=edit).
+ */
+export const applyDraftPreviewFallback = async <TPage>(
+  previewData: DraftPreviewRequest | undefined,
+  fetchPreview: (data: DraftPreviewRequest | undefined) => Promise<TPage | null>
+): Promise<TPage | null> => {
+  if (!previewData || previewData.mode !== 'preview') {
+    return fetchPreview(previewData);
+  }
+
+  try {
+    const page = await fetchPreview(previewData);
+    if (page) {
+      return page;
+    }
+  } catch {
+    // Retry unpublished / denied preview against the editor layout.
+  }
+
+  const { previewTime: _previewTime, ...rest } = previewData;
+  return fetchPreview({
+    ...rest,
+    mode: 'edit',
+  });
+};
+
 export const stripEditingMetadata = (node: unknown): void => {
   if (!node || typeof node !== 'object') {
     return;
