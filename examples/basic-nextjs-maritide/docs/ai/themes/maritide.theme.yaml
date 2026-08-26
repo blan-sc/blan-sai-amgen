@@ -1,0 +1,142 @@
+# Client Brand Theme — MariTide
+# Hand-authored from MariTide_Brand_Guide.pdf (18 pp, 25 Aug 2026) and
+# MariTide_Logo_MARITIME.svg. No live consumer site; Playwright scrape skipped.
+# Hex values and type names are from the brand guide, not inferred.
+
+client:
+  name: "MariTide"
+  sourceUrl: ""
+  extractedAt: "2026-08-26T04:00:00Z"
+  extractedBy: "cursor"
+
+colors:
+  primary: "#03045E"
+  primaryForeground: "#FFFFFF"
+  secondary: "#183C85"
+  secondaryForeground: "#FFFFFF"
+  accent: "#007CC3"
+  accentForeground: "#FFFFFF"
+  background: "#FFFFFF"
+  foreground: "#17213F"
+  muted: "#F2F4FB"
+  mutedForeground: "#4A5578"
+  headerBackground: "#FFFFFF"
+  headerForeground: "#03045E"
+  footerBackground: "#03045E"
+  footerForeground: "#FFFFFF"
+  border: "#D9DEEF"
+  ring: "#007CC3"
+  extra:
+    - { name: "maritime-indigo", value: "#03045E" }
+    - { name: "deep-current", value: "#183C85" }
+    - { name: "wave-blue", value: "#007CC3" }
+    - { name: "sea-glass", value: "#C1E5E4" }
+    - { name: "sea-glass-25", value: "#E7F3F4" }
+    - { name: "cloud", value: "#F2F4FB" }
+    - { name: "ink", value: "#17213F" }
+
+typography:
+  headingFamily: "'Manrope', Arial, Helvetica, sans-serif"
+  headingWeight: "600"
+  bodyFamily: "'Source Sans 3', Arial, Helvetica, sans-serif"
+  bodyWeight: "400"
+  monoFamily: "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+  googleFontsUrl: "https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap"
+  scale:
+    hero: "3rem"
+    h1: "2.25rem"
+    h2: "1.75rem"
+    h3: "1.375rem"
+    body: "1.125rem"
+    small: "1rem"
+  headingTransform: "none"
+  letterSpacing: "normal"
+  lineHeight: "1.15"
+
+spacing:
+  density: "spacious"
+  sectionGap: "4rem"
+  containerMaxWidth: "1200px"
+  containerPadding: "1.5rem"
+
+shape:
+  borderRadius: "0.625rem"
+  buttonRadius: "0.625rem"
+  cardRadius: "1rem"
+  imageRadius: "1rem"
+  shadowStyle: "none"
+  borderStyle: "subtle"
+
+tone:
+  overall: "corporate"
+  colorMode: "light"
+  contrast: "high"
+  imagery: "photography"
+  heroStyle: "full-bleed-image"
+  cardStyle: "image-top"
+  navStyle: "solid-bar"
+
+tailwind:
+  colors:
+    brand:
+      primary: "#03045E"
+      secondary: "#183C85"
+      accent: "#007CC3"
+  fontFamily:
+    heading: ["Manrope", "Arial", "Helvetica", "sans-serif"]
+    body: ["Source Sans 3", "Arial", "Helvetica", "sans-serif"]
+  borderRadius:
+    DEFAULT: "0.625rem"
+    button: "0.625rem"
+    card: "1rem"
+
+cssVariables: |
+  :root {
+    --brand-primary: #03045E;
+    --brand-primary-foreground: #FFFFFF;
+    --brand-secondary: #183C85;
+    --brand-secondary-foreground: #FFFFFF;
+    --brand-accent: #007CC3;
+    --brand-accent-foreground: #FFFFFF;
+    --brand-dark: #03045E;
+    --brand-dark-foreground: #FFFFFF;
+    --brand-bg: #FFFFFF;
+    --brand-fg: #17213F;
+    --brand-muted: #F2F4FB;
+    --brand-muted-fg: #4A5578;
+    --brand-muted-foreground: #4A5578;
+    --brand-header-bg: #FFFFFF;
+    --brand-header-fg: #03045E;
+    --brand-footer-bg: #03045E;
+    --brand-footer-fg: #FFFFFF;
+    --brand-border: #D9DEEF;
+    --brand-ring: #007CC3;
+    --brand-heading-font: 'Manrope', Arial, Helvetica, sans-serif;
+    --brand-body-font: 'Source Sans 3', Arial, Helvetica, sans-serif;
+    --brand-radius: 0.625rem;
+    --brand-button-radius: 0.625rem;
+    --brand-card-radius: 1rem;
+    --brand-sea-glass: #C1E5E4;
+    --brand-sea-glass-25: #E7F3F4;
+  }
+
+extraction:
+  confidence: "high"
+  method: "brand-guide-hand-author"
+  notes:
+    - "No live consumer URL. Playwright scrape skipped by design."
+    - "Palette, type, grid, and component rules taken from MariTide Brand Guide pp. 13-16."
+    - "Logo paths confirmed from MariTide_Logo_MARITIME.svg: #03045E and #007CC3."
+    - "MARITIME Indigo (#03045E) is primary: motif, buttons, headings, footer field."
+    - "Wave Blue (#007CC3) is accent/links only — never the sole way to mark a link; always underline."
+    - "Muted foreground #4A5578 is derived for ≥4.5:1 on White and Cloud; not a named guide swatch."
+    - "Border #D9DEEF is a derived Cloud-adjacent divider; not a named guide swatch."
+    - "Header is a white solid bar so the full lockup (icon + wordmark + descriptor) reads at nav scale."
+    - "Footer is Indigo so a reversed lockup is legal; never place the reversed wordmark on a busy photo."
+    - "Display type is Manrope SemiBold, sentence case, heading line-height 1.10–1.20."
+    - "Text type is Source Sans 3 Regular; 18px consumer body (1.125rem), 16px only for dense ISI."
+    - "Buttons 10px radius, min 44px height, verb-first labels. Cards 16px radius, no heavy shadow."
+    - "ISI is Ink on White and must not use an accordion."
+    - "Motion 150–250ms; honor prefers-reduced-motion; no auto-advancing carousels."
+    - "Never recolor the logo or drop '(maridebart cafraglutide) injection' from the lockup."
+    - "CSS variables are recorded here; Phase 4 inlines the unlayered :root above @layer base."
