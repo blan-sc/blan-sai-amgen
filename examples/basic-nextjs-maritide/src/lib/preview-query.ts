@@ -1,5 +1,8 @@
 import type { Page } from '@sitecore-content-sdk/nextjs';
 
+type PageModeName = Page['mode']['name'];
+type LayoutPageState = NonNullable<Page['layout']['sitecore']['context']['pageState']>;
+
 type QueryValue = string | string[] | undefined;
 
 export type PreviewQueryData = {
@@ -99,7 +102,7 @@ export const asVisitorPreview = (page: Page): Page => {
   const next = JSON.parse(JSON.stringify(page)) as Page;
   next.mode = {
     ...next.mode,
-    name: 'preview',
+    name: 'preview' as PageModeName,
     isEditing: false,
     isPreview: true,
     isNormal: false,
@@ -108,7 +111,7 @@ export const asVisitorPreview = (page: Page): Page => {
 
   if (next.layout?.sitecore?.context) {
     next.layout.sitecore.context.pageEditing = false;
-    next.layout.sitecore.context.pageState = 'preview';
+    next.layout.sitecore.context.pageState = 'preview' as LayoutPageState;
   }
 
   stripEditingMetadata(next.layout);

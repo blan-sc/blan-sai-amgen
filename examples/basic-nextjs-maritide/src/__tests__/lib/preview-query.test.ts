@@ -124,7 +124,7 @@ describe('getPreviewDataFromSearchParams', () => {
     expect(preview.layout.sitecore.context.pageState).toBe('preview');
     expect(
       (
-        preview.layout.sitecore.route?.placeholders['headless-main'][0] as {
+        preview.layout.sitecore.route?.placeholders['headless-main'][0] as unknown as {
           fields: { Title: { value: string; metadata?: unknown } };
         }
       ).fields.Title
@@ -132,7 +132,7 @@ describe('getPreviewDataFromSearchParams', () => {
     expect(page.mode.isEditing).toBe(true);
     expect(
       (
-        page.layout.sitecore.route?.placeholders['headless-main'][0] as {
+        page.layout.sitecore.route?.placeholders['headless-main'][0] as unknown as {
           fields: { Title: { metadata?: unknown } };
         }
       ).fields.Title.metadata
