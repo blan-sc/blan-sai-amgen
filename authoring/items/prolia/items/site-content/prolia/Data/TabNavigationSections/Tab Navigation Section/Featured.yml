@@ -1,0 +1,30 @@
+﻿---
+ID: "95774490-1459-4878-a4ca-49a5e8798cb7"
+Parent: "3fc4e423-32d3-4863-8d15-048fa262f43e"
+Template: "7f966a80-ea45-48bb-af11-a9416836739a"
+Path: "/sitecore/content/product-sites/prolia/Data/TabNavigationSections/Tab Navigation Section/Featured"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T122824Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "cf36a612-9f11-4985-bc60-34e23850e698"
+    - ID: "b7a9024b-7662-4523-be50-8a7c715a0d04"
+      Hint: TabLink
+      Value: |
+        <link class="" querystring="" id="{F9A9A186-1D5A-479E-87EB-FD6A2F354AB8}" anchor="" target="_blank" title="" linktype="internal" text="" url="/product-sites/prolia/Home" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d4f0b69c-f14e-465d-b1ea-f0bb4fc6377f"
+      Hint: TabLabel
+      Value: Featured Test
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025156Z

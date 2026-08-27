@@ -1,0 +1,30 @@
+﻿---
+ID: "4215fd56-5a69-4c2a-b35f-0a6b8371a6d4"
+Parent: "3b9fc166-9b70-4c9f-99db-179b635ef4fd"
+Template: "626c308f-5897-48f3-bf83-aefb503cb1e4"
+Path: "/sitecore/content/product-sites/prolia/Data/NavigationHeaders/Main Navigation/About"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260505T201831Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "51fede9c-dcce-46a7-850e-feea54a25ddf"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "cc6b4b36-fd8b-482b-a733-6c22b926890a"
+      Hint: LinkUrl
+      Value: |
+        <link class="" id="4E96CCFD-D34A-4377-9FB2-37AA948D6CA7" querystring="" anchor="" target="" title="" linktype="internal" text="About" url="/product-sites/prolia/Home/About" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025157Z

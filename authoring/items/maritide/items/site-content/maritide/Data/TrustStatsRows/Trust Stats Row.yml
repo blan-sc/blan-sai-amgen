@@ -1,0 +1,26 @@
+﻿---
+ID: "36c00fc1-ac52-47e9-bd3b-8379f3b797cd"
+Parent: "d2e4872b-e8a5-4091-ba96-12ec7468034d"
+Template: "88376eb8-a0b7-4ffb-aea1-ad143726cfd3"
+Path: "/sitecore/content/product-sites/maritide/Data/TrustStatsRows/Trust Stats Row"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T132508Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3570cffa-a78b-4875-a24e-a78ef54b6550"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "c9f6caf5-6abd-461b-b16c-ac873d4f66b1"
+      Hint: Title
+      Value: Trust Stats Row
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025126Z

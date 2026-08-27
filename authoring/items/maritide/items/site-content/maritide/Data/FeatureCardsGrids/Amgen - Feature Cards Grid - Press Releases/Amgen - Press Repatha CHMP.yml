@@ -1,0 +1,41 @@
+﻿---
+ID: "526667b9-166a-4583-9d45-9990c90d31ec"
+Parent: "ddfbfbcd-498f-449f-9b46-79f2c4258f32"
+Template: "e2014bdc-3af2-4add-a731-86e873ebf24c"
+Path: "/sitecore/content/product-sites/maritide/Data/FeatureCardsGrids/Amgen - Feature Cards Grid - Press Releases/Amgen - Press Repatha CHMP"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260821T180043Z
+    - ID: "3d6a0f6b-523e-491a-8b4d-2b84f10855c2"
+      Hint: CardLink
+      Value: |
+        <link text="POSITIVE CHMP OPINION SUPPORTS BROADER USE OF AMGEN'S REPATHA® BEFORE A FIRST HEART ATTACK OR STROKE" anchor="" linktype="external" class="" title="" target="_self" querystring="" url="https://www.amgen.com/newsroom/press-releases/2026/07/positive-chmp-opinion-supports-broader-use-of-amgens-repatha-before-a-first-heart-attack-or-stroke" />
+    - ID: "3f85410a-d1a3-426d-9908-777c3a0b7de0"
+      Hint: CardDescription
+      Value: <p>PRESS RELEASE 07.29.2026</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b2ce94b6-6ee9-4219-9d3a-693823cc6637"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "c0500111-9439-41c0-89e5-d44cf419ef50"
+      Hint: CardTitle
+      Value: POSITIVE CHMP OPINION SUPPORTS BROADER USE OF AMGEN'S REPATHA® BEFORE A FIRST HEART ATTACK OR STROKE
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T180043Z

@@ -1,0 +1,53 @@
+﻿---
+ID: "46660cd5-7418-44ad-8d9d-17a2fb79506e"
+Parent: "f9a9a186-1d5a-479e-87eb-fd6a2f354ab8"
+Template: "cebd0936-6b37-42b5-b169-369bb1c3c06a"
+Path: "/sitecore/content/product-sites/prolia/Home/Proven Results Safety Profile"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{50AF6EC7-85FD-4B9B-ADF7-1FDE9D9136FE}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 456
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{4B407019-CBA7-4D8F-8990-57D8134B7602}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "410c70ce-702f-4775-a7f5-91dd81d93083"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "549aa464-c23f-470e-ae00-3088b8ed9f52"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Proven Results / Safety Profile
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1cd91ae6-dbe5-40ef-b819-b1959a8a6903"
+      Hint: Title
+      Value: Landing Pages
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260609T204525Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: lp
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d326ecaa-c0a5-4194-a596-c40497dccb87"
+    - ID: "ab4bb7b8-5a86-488b-99da-7c7d545dab0b"
+      Hint: ShowInNavigation
+      Value: 0
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T121347Z

@@ -1,0 +1,45 @@
+﻿---
+ID: "eae115c8-eed4-4e28-ae22-be888d8496b5"
+Parent: "1730afa1-b04b-4264-97a9-9afc98eacd1b"
+Template: "ebb89bff-86ff-496d-b4f7-57fe722342b6"
+Path: "/sitecore/content/product-sites/prolia/Data/HeroBanners/Prolia - Hero Banner"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260821T210314Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "61c5bc1a-453d-4416-8e01-b150cdcfa7b1"
+      Hint: PrimaryLink
+      Value: |
+        <link text="IS PROLIA® RIGHT FOR ME?" anchor="" linktype="external" class="" title="" target="" querystring="" url="https://www.prolia.com/taking-prolia/postmenopausal-osteoporosis" />
+    - ID: "729698a6-1380-45b1-b348-a464e5f9825a"
+      Hint: HeroImage
+      Value: |
+        <Image src="https://blan-demo-2.sitecoresandbox.cloud/api/public/content/83482-section2-img2?v=2515e7fb" dam-id="ojUsgbe4RK2ioxQ4KknCSQ" width="1365" height="543" alt="Woman in a kitchen plating a dish" dam-content-type="Image" thumbnailsrc="https://blan-demo-2.sitecoresandbox.cloud/api/gateway/83482/thumbnail" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c8de9af5-d424-43c7-9f45-593b1972e0bb"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "c61c7b75-21bd-4b9c-995e-671c9605de14"
+      Hint: Title
+      Value: Prolia® has been proven to help strengthen and protect your bones from the risk of fracture
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T171940Z

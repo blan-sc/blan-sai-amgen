@@ -1,0 +1,23 @@
+﻿---
+ID: "b12095f5-337d-475a-bf62-6c3b73143043"
+Parent: "2e64ba0a-ed16-4104-b31b-b23382bdfd67"
+Template: "7d48b2c0-af38-4868-b69f-d8f6cd41cb25"
+Path: "/sitecore/content/product-sites/prolia/Data/TabNavigationSections"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T122743Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e77411da-b01e-4ca4-a0da-9e3441ff862d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T201017Z

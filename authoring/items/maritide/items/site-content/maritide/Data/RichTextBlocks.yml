@@ -1,0 +1,23 @@
+﻿---
+ID: "ee28abc3-dd9f-4d52-884a-21ae6fe74a0c"
+Parent: "b4fcf791-1325-46ef-8b9c-38659ac23b52"
+Template: "95048e8f-2500-4046-a1a3-385bd346d67e"
+Path: "/sitecore/content/product-sites/maritide/Data/RichTextBlocks"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T142041Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "58153052-4d49-466b-b708-9d36d583c783"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025124Z

@@ -1,0 +1,26 @@
+﻿---
+ID: "b4f560f1-1fa9-48f5-85a3-8012c5e824b7"
+Parent: "82394a8d-f4e4-4565-a555-e1ddf1251366"
+Template: "b2b2ee2c-f290-4e92-bfc8-14cd367e3ea3"
+Path: "/sitecore/content/product-sites/maritide/Data/TabNavigationSections/Tab Navigation Section"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T122804Z
+    - ID: "44e9b658-15ba-436f-9d91-bf07e6e21059"
+      Hint: Title
+      Value: Tab Navigation Section
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "90c9a1bd-0661-41da-a183-00f03b88bdcf"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025125Z

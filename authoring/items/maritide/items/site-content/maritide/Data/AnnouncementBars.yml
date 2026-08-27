@@ -1,0 +1,23 @@
+﻿---
+ID: "76daebd2-132b-419c-ae06-8ee1a55fa15a"
+Parent: "b4fcf791-1325-46ef-8b9c-38659ac23b52"
+Template: "505568e9-7842-4e74-aa8f-d31c529c7e47"
+Path: "/sitecore/content/product-sites/maritide/Data/AnnouncementBars"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T113428Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "06897dc4-4681-4e1c-8598-8634581bbc9a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025120Z

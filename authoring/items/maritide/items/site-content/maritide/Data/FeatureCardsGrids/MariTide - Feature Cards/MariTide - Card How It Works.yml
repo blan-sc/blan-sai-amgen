@@ -1,0 +1,52 @@
+﻿---
+ID: "6c76d109-6e18-45f5-90d0-32d6dee98654"
+Parent: "4f016856-93ae-4580-b53b-f7ebfae3965b"
+Template: "e2014bdc-3af2-4add-a731-86e873ebf24c"
+Path: "/sitecore/content/product-sites/maritide/Data/FeatureCardsGrids/MariTide - Feature Cards/MariTide - Card How It Works"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "5e2a1904-c849-4f54-b85d-8362c4ab6bf3"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260826T045410Z
+    - ID: "3d6a0f6b-523e-491a-8b4d-2b84f10855c2"
+      Hint: CardLink
+      Value: |
+        <link text="See how it works" anchor="how-it-works" linktype="external" class="" title="" target="_self" querystring="" url="#how-it-works" />
+    - ID: "3f85410a-d1a3-426d-9908-777c3a0b7de0"
+      Hint: CardDescription
+      Value: "<p>A monthly antibody-peptide conjugate that acts on two hormone pathways involved in appetite and metabolism.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9fa8d6e7-b052-47f7-a695-3d3156e61040"
+    - ID: "ad732d62-2a3e-452a-b7d6-8f943b616f6d"
+      Hint: CardImage
+      Value: |
+        <Image src="https://blan-demo-2.sitecoresandbox.cloud/api/public/content/83862-section6-img1?v=de19747a" dam-id="Q6ZPKi0SSBy1rBs5OiS3sA" width="1400" height="960" alt="Two adults talking outdoors in an unhurried everyday moment" dam-content-type="Image" thumbnailsrc="https://blan-demo-2.sitecoresandbox.cloud/api/gateway/83862/thumbnail" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "c0500111-9439-41c0-89e5-d44cf419ef50"
+      Hint: CardTitle
+      Value: How MariTide works
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T045431Z

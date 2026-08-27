@@ -1,0 +1,34 @@
+﻿---
+ID: "daff60d3-9c2c-42cb-af5a-565f5e41d29e"
+Parent: "3fe0cecc-547e-4260-a3fb-0c1123108dc7"
+Template: "91715b4f-d2ef-4748-ab3a-3653739f4c19"
+Path: "/sitecore/content/product-sites/prolia/Data/HeroBannerCarousels/Amgen - Hero Banner Carousel"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260821T175909Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "99fed4d9-b7a8-4d86-9ca4-c970c351afb5"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "c278227b-e06a-4f97-a1d8-1c0505ac4781"
+      Hint: Title
+      Value: Amgen featured stories
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T175909Z

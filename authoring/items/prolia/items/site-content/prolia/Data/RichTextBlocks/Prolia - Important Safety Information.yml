@@ -1,0 +1,41 @@
+﻿---
+ID: "27d2c52f-eb47-48a2-be44-1ca0691bf832"
+Parent: "5d5bae72-903f-4093-9d5a-54124ec6f65a"
+Template: "d74f19b9-2239-4f05-8b2f-727393777ed8"
+Path: "/sitecore/content/product-sites/prolia/Data/RichTextBlocks/Prolia - Important Safety Information"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "1e23eeda-e14c-429f-8ca5-4f1d3de10949"
+      Hint: Body
+      Value: |
+        <div class="ck-content"><h3><strong>What is the most important information I should know about Prolia®?</strong></h3><p>If you receive Prolia, you should not receive XGEVA® (denosumab). Prolia contains the same medicine as XGEVA®.</p><p>&nbsp;</p><p><strong>What are the possible side effects of Prolia®?</strong></p><p>It is not known if the use of Prolia® over a long period of time may cause slow healing of broken bones. The most common side effects of Prolia® in women being treated for osteoporosis after menopause are back pain, pain in your arms and legs, high cholesterol, muscle pain, and bladder infection.</p><p>&nbsp;</p><p>The most common side effects of Prolia® in men with osteoporosis are back pain, joint pain, and common cold (runny nose or sore throat). These are not all the possible side effects of Prolia®. Call your doctor for medical advice about side effects.</p><p>&nbsp;</p><p>You are encouraged to report negative side effects of prescription drugs to the FDA. Visit <a href="https://www.fda.gov/medwatch">www.fda.gov/medwatch</a>, or call 1-800-FDA-1088. Please see Prolia® full <a href="https://www.pi.amgen.com/united_states/prolia/prolia_pi.pdf">Prescribing Information</a> and <a href="https://www.pi.amgen.com/united_states/prolia/prolia_mg.pdf">Medication Guide</a>.</p><p>&nbsp;</p><h3><strong>Approved Uses</strong></h3><ul><li>Prolia® is a prescription medicine used to treat osteoporosis in women after menopause who are at high risk for fracture or cannot use another osteoporosis medicine or other osteoporosis medicines did not work well.</li><li>Prolia® is a prescription medicine used to increase bone mass in men with osteoporosis who are at high risk for fracture.</li><li>Prolia® is a prescription medicine used to treat osteoporosis in men and women who will be taking corticosteroid medicines (such as prednisone) for at least six months and are at high risk for fracture.</li><li>Prolia® is a prescription medicine used to treat bone loss in men who are at high risk for fracture receiving certain treatments for prostate cancer that has not spread to other parts of the body.</li><li>Prolia® is a prescription medicine used to treat bone loss in women who are at high risk for fracture receiving certain treatments for breast cancer that has not spread to other parts of the body.</li></ul></div>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260821T210357Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "8a1bde30-c1a6-4eb1-b30a-c9202cd3980a"
+      Hint: Title
+      Value: Important Safety Information
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9fd51422-f1d0-47d4-8590-63e532ee5fc1"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T061156Z

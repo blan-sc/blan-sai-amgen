@@ -1,0 +1,40 @@
+﻿---
+ID: "0f4fddd4-4e4c-4e59-b1b9-818be4bf4262"
+Parent: "9f271992-529c-46d5-9ca0-8d9f6b6b0f13"
+Template: "d7a407de-322f-432e-8d2c-4f46d11835b1"
+Path: "/sitecore/content/product-sites/prolia/Data/TrustStatsRows/Prolia - Trust Stats/Prolia - Stat 20 Years"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260821T210334Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "6ad625f0-b625-4601-8e26-1f5ef2fc67a5"
+      Hint: StatDescription
+      Value: <p>†The first clinical trial with people began in 2001.</p>
+    - ID: "7695364f-149f-49c0-b08a-4a8ee6c1b9d1"
+      Hint: StatLabel
+      Value: YEARS SINCE THE FIRST PROLIA® CLINICAL TRIAL BEGAN†
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a2576c84-6416-46cc-aa61-b1758ca26c45"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "c477d979-2d2d-4aff-bccc-aa8b1783a8d7"
+      Hint: StatValue
+      Value: 20
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T210334Z

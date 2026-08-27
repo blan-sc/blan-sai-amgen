@@ -1,0 +1,26 @@
+﻿---
+ID: "78d8a9bd-c0fb-4dd3-91f9-da1046f2ead1"
+Parent: "7e2dd9df-368d-497e-8c6b-6360de25938f"
+Template: "0a12df91-36fc-4579-8dbc-a1d23c13ed74"
+Path: "/sitecore/content/product-sites/maritide/Data/FAQAccordions/FAQ Accordion"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T141554Z
+    - ID: "42bb555a-02bc-4294-ad37-de15225aacf4"
+      Hint: Title
+      Value: FAQ Accordion
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b52148e6-99fe-4699-887f-f2bec37b7add"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025120Z

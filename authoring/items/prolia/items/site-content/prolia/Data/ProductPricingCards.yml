@@ -1,0 +1,23 @@
+﻿---
+ID: "891df232-ed27-41fa-bab6-852c1e6b9527"
+Parent: "2e64ba0a-ed16-4104-b31b-b23382bdfd67"
+Template: "f9a2b3cb-9532-410b-a181-7cfe190d69e5"
+Path: "/sitecore/content/product-sites/prolia/Data/ProductPricingCards"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T130339Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d8c8c1a5-d798-467f-a52f-fca5d0b400e2"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T201016Z

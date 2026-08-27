@@ -1,0 +1,23 @@
+﻿---
+ID: "2f928908-de36-4d6e-b741-9927d34fa806"
+Parent: "9b2a3d65-1634-41af-88a8-db6d683e01b2"
+Template: "449fe2dc-8d9a-439e-8bb1-6ebb01d43083"
+Path: "/sitecore/content/product-sites/prolia/Home/Data/SearchCollection"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260818T081805Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9bffafe4-6ad6-497a-8d9c-b0f6ba376eca"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T201010Z

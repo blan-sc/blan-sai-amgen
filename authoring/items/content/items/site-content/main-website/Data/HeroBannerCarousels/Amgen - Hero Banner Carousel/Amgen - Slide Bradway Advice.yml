@@ -1,0 +1,49 @@
+﻿---
+ID: "5301da24-3a03-4d45-bef3-8d282a3091b4"
+Parent: "fe36c754-f3fc-4954-91bf-1da699338dc9"
+Template: "4828b260-dc19-4c4f-bf0e-1dd5ae47edcc"
+Path: "/sitecore/content/main/main-website/Data/HeroBannerCarousels/Amgen - Hero Banner Carousel/Amgen - Slide Bradway Advice"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1474d8b8-e0ec-4846-9710-6a81df7a519f"
+      Hint: SlideTitle
+      Value: CEO Bob Bradway's Advice to the Next Generation of Innovators
+    - ID: "2441786d-3461-4129-870d-448832993247"
+      Hint: PrimaryLink
+      Value: |
+        <link text="Read Story" anchor="" linktype="external" class="" title="" target="_self" querystring="" url="https://www.amgen.com/stories/2026/08/ceo-bob-bradways-advice-to-the-next-generation-of-innovators" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260821T180058Z
+    - ID: "25d25511-69d5-489b-8df0-ab9ae8f48964"
+      Hint: SlideImage
+      Value: |
+        <Image src="https://blan-demo-2.sitecoresandbox.cloud/api/public/content/83188-section5-img19?v=0ab04346" dam-id="KEN_DNCMTRi6MuyKApLmPg" width="2880" height="1140" alt="$name" dam-content-type="Image" thumbnailsrc="https://blan-demo-2.sitecoresandbox.cloud/api/gateway/83188/thumbnail" />
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f63b5c4f-987e-4b4a-85d3-9ef1eb02fa2b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T180058Z
+    - ID: "d9d24d4d-659e-4155-9137-9a3f25cf1937"
+      Hint: SecondaryLink
+      Value: |
+        <link text="" anchor="" linktype="external" class="" title="" target="" querystring="" url="#" />
+    - ID: "f3094864-2fa0-4bb4-b4a6-a773bf06b96f"
+      Hint: SlideSubtitle
+      Value: <p>Leadership 08.12.2026</p>

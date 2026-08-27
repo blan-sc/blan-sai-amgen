@@ -1,0 +1,41 @@
+﻿---
+ID: "5f4ec21c-1bf1-46a8-86f9-ae8856a50357"
+Parent: "ee28abc3-dd9f-4d52-884a-21ae6fe74a0c"
+Template: "d74f19b9-2239-4f05-8b2f-727393777ed8"
+Path: "/sitecore/content/product-sites/maritide/Data/RichTextBlocks/MariTide - Important Safety Information"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "1e23eeda-e14c-429f-8ca5-4f1d3de10949"
+      Hint: Body
+      Value: |
+        <div class="ck-content"><h3><strong>What is the most important information I should know about MariTide®?</strong></h3><p>MariTide® (maridebart cafraglutide) injection may cause serious side effects, including:</p><ul><li><strong>Possible thyroid tumors, including cancer.</strong> Tell your healthcare professional if you get a lump or swelling in your neck, hoarseness, trouble swallowing, or shortness of breath. These may be symptoms of thyroid cancer. In studies with rodents, medicines that work like MariTide caused thyroid tumors, including thyroid cancer. It is not known if MariTide will cause thyroid tumors or a type of thyroid cancer called medullary thyroid carcinoma (MTC) in people.</li><li><strong>Inflammation of the pancreas (pancreatitis).</strong> Stop using MariTide and call your healthcare professional right away if you have severe pain in your stomach area (abdomen) that will not go away, with or without vomiting. You may feel the pain from your abdomen to your back.</li><li><strong>Gallbladder problems.</strong> MariTide may cause gallbladder problems, including gallstones. Some gallbladder problems need surgery. Call your healthcare professional if you have pain in your upper stomach, fever, yellowing of skin or eyes (jaundice), or clay-colored stools.</li><li><strong>Low blood sugar (hypoglycemia).</strong> Your risk for low blood sugar may be higher if you use MariTide with medicines known to cause low blood sugar, such as a sulfonylurea or insulin. Signs include dizziness, sweating, confusion, drowsiness, headache, blurred vision, slurred speech, shakiness, fast heartbeat, anxiety, irritability, hunger, or feeling jittery.</li><li><strong>Kidney problems (kidney failure).</strong> In people who have kidney problems, diarrhea, nausea, and vomiting may cause a loss of fluids (dehydration), which may cause kidney problems to get worse. It is important for you to drink fluids to help reduce your chance of dehydration.</li><li><strong>Serious allergic reactions.</strong> Stop using MariTide and get medical help right away if you have any symptoms of a serious allergic reaction, including swelling of your face, lips, tongue, or throat; problems breathing or swallowing; severe rash or itching; fainting or feeling dizzy; or very rapid heartbeat.</li><li><strong>Changes in vision</strong> in people with type 2 diabetes. Tell your healthcare professional if you have changes in vision during treatment.</li><li><strong>Increased heart rate.</strong> MariTide can increase your heart rate while you are at rest. Tell your healthcare professional if you feel your heart racing or pounding and it lasts for several minutes.</li><li><strong>Depression or thoughts of suicide.</strong> You should pay attention to any mental changes, especially sudden changes in your mood, behaviors, thoughts, or feelings. Call your healthcare professional right away if you have any mental changes that are new, worse, or worry you.</li></ul><h3>&nbsp;</h3><h3><strong>Who should not take MariTide®?</strong></h3><p>Do not use MariTide if you or any of your family have ever had MTC or if you have Multiple Endocrine Neoplasia syndrome type 2 (MEN 2); or if you have had a serious allergic reaction to maridebart cafraglutide or any of the ingredients in MariTide.</p><p>&nbsp;</p><h3><strong>What should I tell my healthcare professional before using MariTide®?</strong></h3><p>Tell your healthcare professional if you have or have had problems with your pancreas or kidneys; type 2 diabetes and a history of diabetic retinopathy; depression, suicidal thoughts, or mental health issues; are pregnant or plan to become pregnant; or are breastfeeding or plan to breastfeed. Tell your healthcare professional about all the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements. MariTide slows stomach emptying and can affect medicines that need to pass through the stomach quickly.</p><p>&nbsp;</p><h3><strong>What are the possible side effects of MariTide®?</strong></h3><p>The most common side effects of MariTide include nausea, vomiting, constipation, and diarrhea. In a Phase 2 study, gastrointestinal side effects were usually mild to moderate, more common when treatment started, and less frequent when the dose was increased gradually.</p><p>&nbsp;</p><p>These are not all the possible side effects of MariTide. Call your doctor for medical advice about side effects. You are encouraged to report negative side effects of prescription drugs to the FDA. Visit <a href="https://www.fda.gov/medwatch">www.fda.gov/medwatch</a>, or call 1-800-FDA-1088.</p><p>&nbsp;</p><h3><strong>Approved uses</strong></h3><p>MariTide® (maridebart cafraglutide) injection is a prescription medicine used, along with a reduced-calorie diet and increased physical activity, to help adults living with obesity, or with overweight and a weight-related condition, manage their weight over time.</p><p>&nbsp;</p><p>MariTide is not for use in people with type 1 diabetes or for the treatment of obesity in children.</p></div>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260826T045353Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "8a1bde30-c1a6-4eb1-b30a-c9202cd3980a"
+      Hint: Title
+      Value: Important safety information
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "25f5bf45-498c-4bd8-ab1d-816fd8a99233"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T064444Z

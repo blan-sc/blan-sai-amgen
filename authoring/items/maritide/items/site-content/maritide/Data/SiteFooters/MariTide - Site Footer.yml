@@ -1,0 +1,35 @@
+﻿---
+ID: "19a94eb3-7005-4440-811c-5fe2ad6d8ff5"
+Parent: "96602d8b-4eb9-47be-9613-10068ca679a7"
+Template: "98b34bff-0d74-4798-b2d8-cb52c19f7c92"
+Path: "/sitecore/content/product-sites/maritide/Data/SiteFooters/MariTide - Site Footer"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260826T045334Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "5919f99f-a1e5-40a0-8d2e-c5f033fe9ed7"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T045334Z
+    - ID: "e65848de-74a2-4211-b246-a022b7da6f6e"
+      Hint: BrandLogo
+      Value: |
+        <Image src="https://blan-demo-2.sitecoresandbox.cloud/api/public/content/83900-section9-img1?v=9ebbc8ca" dam-id="LmLAF7vMSSC9Jjdfbw76Xw" width="1782" height="454" alt="Amgen®" dam-content-type="Image" thumbnailsrc="https://blan-demo-2.sitecoresandbox.cloud/api/gateway/83900/thumbnail" />

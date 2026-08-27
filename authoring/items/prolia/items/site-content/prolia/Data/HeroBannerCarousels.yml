@@ -1,0 +1,23 @@
+﻿---
+ID: "3fe0cecc-547e-4260-a3fb-0c1123108dc7"
+Parent: "2e64ba0a-ed16-4104-b31b-b23382bdfd67"
+Template: "40f156b6-8298-4edd-ae19-ccb4030ca11e"
+Path: "/sitecore/content/product-sites/prolia/Data/HeroBannerCarousels"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260505T170146Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d7997a45-4fbc-47a0-8c75-144a25aa5c0c"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T201013Z

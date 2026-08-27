@@ -1,0 +1,42 @@
+﻿---
+ID: "1914343c-1ec4-4f34-acbc-c79c1dab55dd"
+Parent: "2d055bf5-9acb-4af8-a9e9-4007d81bd9de"
+Template: "e187c021-1120-44d3-a5e2-40f815504c28"
+Path: "/sitecore/content/product-sites/maritide/Presentation/Page Designs"
+BranchID: "45cf9f42-b3ac-4412-aab9-f8441c7e448e"
+SharedFields:
+- ID: "ba1f60d6-3deb-40cc-bb61-eec772279ee1"
+  Hint: TemplatesMapping
+  Value: "%7bCEBD0936-6B37-42B5-B169-369BB1C3C06A%7d%3d%257B66FAD565-2055-480C-B5CD-656D378AC345%257D%26%7b74360AD2-D3DF-4FCE-834C-2F5420488677%7d%3d%257B22039A96-568C-491B-944D-F6E9B9A22DDC%257D%26%7b50AF6EC7-85FD-4B9B-ADF7-1FDE9D9136FE%7d%3d%257BED1F683C-7FF5-415B-8FCE-21F9A31DF841%257D"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "10fc2fbe-2b55-4b6b-9cd3-1f7d583bd73c"
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{2EA756FA-AED6-4599-83B7-36FEFE229B31}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T110504Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\federico.mujica@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\federico.mujica@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c019ae16-e849-419e-b771-2e2cfca37ef6"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025203Z

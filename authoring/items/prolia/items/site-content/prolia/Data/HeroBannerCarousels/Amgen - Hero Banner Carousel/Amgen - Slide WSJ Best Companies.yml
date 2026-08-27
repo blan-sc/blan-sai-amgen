@@ -1,0 +1,56 @@
+﻿---
+ID: "f96ba27a-85b2-4789-b34e-7ca463ddefcd"
+Parent: "daff60d3-9c2c-42cb-af5a-565f5e41d29e"
+Template: "4828b260-dc19-4c4f-bf0e-1dd5ae47edcc"
+Path: "/sitecore/content/product-sites/prolia/Data/HeroBannerCarousels/Amgen - Hero Banner Carousel/Amgen - Slide WSJ Best Companies"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "7b12c110-fbd5-4c6c-8c20-f8839cb8ad5d"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1474d8b8-e0ec-4846-9710-6a81df7a519f"
+      Hint: SlideTitle
+      Value: Amgen Named to The Wall Street Journal's Inaugural 2026 Best Companies for the Future List
+    - ID: "2441786d-3461-4129-870d-448832993247"
+      Hint: PrimaryLink
+      Value: |
+        <link text="Read Story" anchor="" linktype="external" class="" title="" target="_self" querystring="" url="https://www.amgen.com/stories/2026/08/amgen-named-to-the-wall-street-journals-inaugural-2026-best-companies-for-the-future-list" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260821T180055Z
+    - ID: "25d25511-69d5-489b-8df0-ab9ae8f48964"
+      Hint: SlideImage
+      Value: |
+        <Image src="https://blan-demo-2.sitecoresandbox.cloud/api/public/content/83181-section5-img16?v=ee1a2a97" dam-id="ioJAf98HTA2zpAWJgoL74w" width="2880" height="1140" alt="$name" dam-content-type="Image" thumbnailsrc="https://blan-demo-2.sitecoresandbox.cloud/api/gateway/83181/thumbnail" />
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c514dc5a-b990-4b65-a03e-3e2e7236c409"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T180228Z
+    - ID: "d9d24d4d-659e-4155-9137-9a3f25cf1937"
+      Hint: SecondaryLink
+      Value: |
+        <link text="" anchor="" linktype="external" class="" title="" target="" querystring="" url="#" />
+    - ID: "f3094864-2fa0-4bb4-b4a6-a773bf06b96f"
+      Hint: SlideSubtitle
+      Value: <p>People &amp; Culture 08.20.2026</p>

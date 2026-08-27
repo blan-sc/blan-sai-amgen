@@ -1,0 +1,46 @@
+﻿---
+ID: "8e01c0f1-84f4-4857-8d6a-f149c7c1ceb3"
+Parent: "2551c09d-d14a-4fb9-8a38-a9d9937e8949"
+Template: "980cb544-bd26-4866-83bb-6dbeb9156558"
+Path: "/sitecore/content/product-sites/prolia/Data/CTABanners/Amgen - CTA Banner - Our Story"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260821T175912Z
+    - ID: "492f28cd-0465-42ee-b7fe-df452729e9bd"
+      Hint: PrimaryLink
+      Value: |
+        <link text="Watch Video" anchor="" linktype="external" class="" title="" target="_self" querystring="" url="#" />
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5df404ee-3194-414a-844d-689d3b47355c"
+      Hint: Title
+      Value: Our Story
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0eab822d-ccad-4b01-b20c-e0fbfd1504ae"
+    - ID: "8deb4b1a-46de-44af-8bbf-487ca0cba907"
+      Hint: SecondaryLink
+      Value: |
+        <link text="Learn more" anchor="" linktype="external" class="" title="" target="_self" querystring="" url="https://www.amgen.com/about" />
+    - ID: "ba6a94ea-4b1f-4160-a0db-35b15779afe7"
+      Hint: BackgroundImage
+      Value: |
+        <Image src="https://blan-demo-2.sitecoresandbox.cloud/api/public/content/83342-section9-img38?v=67e0c950" dam-id="WUtUY9wISwGTSmqI3lC13Q" width="1280" height="720" alt="Video poster" dam-content-type="Image" thumbnailsrc="https://blan-demo-2.sitecoresandbox.cloud/api/gateway/83342/thumbnail" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T175912Z

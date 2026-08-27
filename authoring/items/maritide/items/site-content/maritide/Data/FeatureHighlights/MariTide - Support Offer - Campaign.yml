@@ -1,0 +1,49 @@
+﻿---
+ID: "48975b5a-7449-44d9-85fe-ce720d3897d7"
+Parent: "50819d3b-de74-4057-b083-f3fbeb3592ab"
+Template: "73a389ee-482a-4974-b4cf-76996b15a5f3"
+Path: "/sitecore/content/product-sites/maritide/Data/FeatureHighlights/MariTide - Support Offer - Campaign"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260826T130731Z
+    - ID: "3e0cc0d3-5d90-4b6a-b1b5-d9c61a5bb994"
+      Hint: PrimaryLink
+      Value: |
+        <link text="Continue enrollment" anchor="" linktype="external" class="" title="" target="_blank" querystring="" url="https://www.amgensupportplus.com/copay" />
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5f369cde-7169-4823-bb4a-8c68f68e0c82"
+      Hint: EyebrowText
+      Value: Amgen SupportPlus
+    - ID: "801e9d29-fa73-4b5a-8cde-04cde87dae6a"
+      Hint: Title
+      Value: Continue your SupportPlus enrollment
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "32bab23f-f744-46f3-ba77-100885ce02a1"
+    - ID: "a6546f1c-d76a-4e24-990d-46e3d464c491"
+      Hint: Description
+      Value: |
+        <p>If you already started exploring Amgen® SupportPlus, eligible commercially insured patients may pay as little as $0 out of pocket for each dose. Finish enrollment and review next steps when you are ready.</p><p>*Eligibility criteria and program maximums apply. Not valid for patients enrolled in Medicare, Medicaid, or other federal or state healthcare programs. See <a href="https://www.amgensupportplus.com/copay">amgensupportplus.com/copay</a> for full terms and conditions.</p>
+    - ID: "aefd22cc-1d3e-4f53-a7f3-d30ccf7030af"
+      Hint: FeatureImage
+      Value: |
+        <Image src="https://blan-demo-2.sitecoresandbox.cloud/api/public/content/83616-section5-img14?v=e86e204b" dam-id="3cUwXzQHQF2ZBdQO78GHBg" width="863" height="594" dam-content-type="Image" thumbnailsrc="https://blan-demo-2.sitecoresandbox.cloud/api/gateway/83616/thumbnail" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T130731Z

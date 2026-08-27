@@ -1,0 +1,39 @@
+﻿---
+ID: "b6d7423c-5f5b-4e5a-97fa-586572a08ce2"
+Parent: "f81e9482-68fc-44ee-b3e2-3e979689f35d"
+Template: "9b720c4e-e7e7-4c12-bca1-e92270b476cc"
+Path: "/sitecore/content/product-sites/maritide/Data/NavigationHeaders/Amgen - Main Navigation"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c40aa29-7c5e-405d-a252-371ca36bd422"
+      Hint: CtaLink
+      Value: |
+        <link text="" anchor="" linktype="external" class="" title="" target="" querystring="" url="#" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260821T175909Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "17b8ae3e-bc0b-4b57-ad46-be3f15d12eb5"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "be108bcc-b20f-49b5-8dd2-ee56f2a26023"
+      Hint: BrandLogo
+      Value: |
+        <Image src="https://blan-demo-2.sitecoresandbox.cloud/api/public/content/83174-section4-img1?v=89266cc3" dam-id="OWQZYe1US96Xtk7geLQA8A" width="1782" height="454" alt="Amgen Logo" dam-content-type="Image" thumbnailsrc="https://blan-demo-2.sitecoresandbox.cloud/api/gateway/83174/thumbnail" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T175910Z

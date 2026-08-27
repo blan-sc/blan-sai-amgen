@@ -1,0 +1,30 @@
+﻿---
+ID: "8bb6cae7-b867-457f-ba7e-e9181dd2ad2d"
+Parent: "7e55b182-bcbb-4470-be4c-c0fd8b754da5"
+Template: "626c308f-5897-48f3-bf83-aefb503cb1e4"
+Path: "/sitecore/content/product-sites/maritide/Data/NavigationHeaders/Main Navigation/About"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260505T201831Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ccf787ba-b65f-48eb-a983-83a9bd85ef4f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "cc6b4b36-fd8b-482b-a733-6c22b926890a"
+      Hint: LinkUrl
+      Value: |
+        <link class="" querystring="" id="15ADA30F-236F-4A9B-B54D-D9C235587DF2" anchor="" target="" title="" linktype="internal" text="About" url="/product-sites/maritide/Home/About" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025310Z

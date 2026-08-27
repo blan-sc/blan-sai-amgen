@@ -1,0 +1,23 @@
+﻿---
+ID: "9c839ed2-42e1-40a4-9c65-b3e79045124e"
+Parent: "2e64ba0a-ed16-4104-b31b-b23382bdfd67"
+Template: "241185e3-179a-4689-a63b-760b3e9fdde3"
+Path: "/sitecore/content/product-sites/prolia/Data/FAQAccordions"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T141526Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4224b328-4803-4918-9a7e-385f70787c87"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T201011Z

@@ -1,0 +1,23 @@
+﻿---
+ID: "ddf2f14c-4a7f-4093-9ca6-4f5e8c165523"
+Parent: "b4fcf791-1325-46ef-8b9c-38659ac23b52"
+Template: "01e1e871-f228-46e6-817e-f5e9a0018be6"
+Path: "/sitecore/content/product-sites/maritide/Data/LegalComplianceBanners"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T131336Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "db34134e-fc32-47c4-8a34-57276d59f9b6"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025122Z

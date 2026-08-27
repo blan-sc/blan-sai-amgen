@@ -1,0 +1,20 @@
+{
+  "namespace": "Maritide.Content",
+  "dependsOn": ["Main.Templates", "FmcCustomDemo.Project"],
+  "items": {
+    "includes": [
+      {
+        "name": "content-tenant",
+        "path": "/sitecore/content/product-sites",
+        "scope": "SingleItem",
+        "allowedPushOperations": "CreateAndUpdate"
+      },
+      {
+        "name": "site-content",
+        "path": "/sitecore/content/product-sites/maritide",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      }
+    ]
+  }
+}

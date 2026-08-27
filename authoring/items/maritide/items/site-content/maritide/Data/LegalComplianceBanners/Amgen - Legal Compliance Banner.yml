@@ -1,0 +1,41 @@
+﻿---
+ID: "075147d7-6fff-4286-a34b-54a4f8980a21"
+Parent: "ddf2f14c-4a7f-4093-9ca6-4f5e8c165523"
+Template: "460f2b72-a839-4a13-8a9e-4c75b93ce1a5"
+Path: "/sitecore/content/product-sites/maritide/Data/LegalComplianceBanners/Amgen - Legal Compliance Banner"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260821T175909Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "6c7c427a-4516-40ee-9a91-58961cf2a788"
+      Hint: Title
+      Value: 
+    - ID: "8b983eb1-6611-472e-9bb6-43cfb3e59036"
+      Hint: PrimaryLink
+      Value: |
+        <link text="Click here for more information." anchor="" linktype="external" class="" title="" target="_self" querystring="" url="#" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0218c797-941c-4cdf-afb0-7382cf6afa26"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T175910Z
+    - ID: "ed70c4a6-83ac-4423-9cff-ec8ecfd8303a"
+      Hint: Description
+      Value: <p>Global hotline for Ukrainian refugee patients participating in an Amgen clinical trial.</p>

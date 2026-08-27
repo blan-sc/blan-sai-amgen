@@ -1,0 +1,23 @@
+﻿---
+ID: "6b6f2388-b260-47d6-87d9-0eba90d612a2"
+Parent: "b4fcf791-1325-46ef-8b9c-38659ac23b52"
+Template: "1c4155d9-9038-4372-8d50-df5230cc3d5f"
+Path: "/sitecore/content/product-sites/maritide/Data/ValuePropositionGrids"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T131905Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4b38a35e-fcd9-4f2d-aef3-b0dd097f4528"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025126Z

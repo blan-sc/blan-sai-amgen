@@ -1,0 +1,26 @@
+﻿---
+ID: "2cb6b3f4-ff53-4fe1-b5b3-3d41ebec4bed"
+Parent: "9b2a3d65-1634-41af-88a8-db6d683e01b2"
+Template: "bbf97517-1fe5-405b-aae7-5309be26249a"
+Path: "/sitecore/content/product-sites/prolia/Home/Data/FeatureCardsGrid-WithImages"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260409T090343Z
+    - ID: "70398829-0ffa-4e5c-8b7c-0103cf5651c9"
+      Hint: SectionTitle
+      Value: "FeatureCardsGrid-WithImages"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f032660b-11e4-46b8-8924-d0e360972345"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T201010Z

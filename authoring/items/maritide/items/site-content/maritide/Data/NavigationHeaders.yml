@@ -1,0 +1,23 @@
+﻿---
+ID: "f81e9482-68fc-44ee-b3e2-3e979689f35d"
+Parent: "b4fcf791-1325-46ef-8b9c-38659ac23b52"
+Template: "c26817c1-89f4-435a-b3cc-5cb20692886e"
+Path: "/sitecore/content/product-sites/maritide/Data/NavigationHeaders"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260505T201809Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "dad5cd89-ceb3-40d7-96c1-6e1e1ede180a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025123Z

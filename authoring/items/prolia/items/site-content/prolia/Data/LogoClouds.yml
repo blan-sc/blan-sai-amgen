@@ -1,0 +1,23 @@
+﻿---
+ID: "a770e84f-dc71-49f0-8d16-297e658b8777"
+Parent: "2e64ba0a-ed16-4104-b31b-b23382bdfd67"
+Template: "250b1404-5b91-4249-aa2e-b8adf034e768"
+Path: "/sitecore/content/product-sites/prolia/Data/LogoClouds"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T135727Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "18f15f4b-be22-4375-a381-d5af9cf696a4"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T201014Z

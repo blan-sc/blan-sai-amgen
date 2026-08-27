@@ -1,0 +1,210 @@
+﻿---
+ID: "f9a9a186-1d5a-479e-87eb-fd6a2f354ab8"
+Parent: "6873595f-2aeb-4c3b-9380-62d3a40b147d"
+Template: "cebd0936-6b37-42b5-b169-369bb1c3c06a"
+Path: "/sitecore/content/product-sites/prolia/Home"
+BranchID: "45cf9f42-b3ac-4412-aab9-f8441c7e448e"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: 
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{A5BC37E7-ED96-4C1E-8590-A26E64DB55EA}"
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{0A9592AD-E091-484B-AAAF-A833AE538C72}" />
+- ID: "ca9b9f52-4fb0-4f87-a79f-24dea62cda65"
+  Hint: __Default workflow
+  Value: "{A5BC37E7-ED96-4C1E-8590-A26E64DB55EA}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "6d4501cb-13d7-4805-8924-409c7948e78f"
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{F558BEC9-C602-4D7A-B9A1-D0411C946EA4}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 2
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{03F1340D-3D8D-4C5E-8078-7CEC7743E5BC}"
+              p:before="*"
+              s:ds="e0f27837-6f29-46a0-9732-0ea911bdbf87"
+              s:id="{58490557-5582-4B19-9E31-CE6A80F95D93}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B76C28124-4B71-4B12-8D84-3E24CE763352%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{6F84D2F6-CDB3-44CA-86DF-95D1409045CB}"
+              p:after="r[@uid='{03F1340D-3D8D-4C5E-8078-7CEC7743E5BC}']"
+              s:ds="eae115c8-eed4-4e28-ae22-be888d8496b5"
+              s:id="{A41A47A5-D305-4ADC-BFC8-CCB0F301DDCF}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B27BDA35F-C551-4B6D-BE03-95E593D7BA12%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="headless-main" />
+            <r
+              uid="{82379F65-C22E-4535-92FD-2DF7E4800657}"
+              p:after="r[@uid='{6F84D2F6-CDB3-44CA-86DF-95D1409045CB}']"
+              s:ds="9f271992-529c-46d5-9ca0-8d9f6b6b0f13"
+              s:id="{E6D0C7C1-ACFF-4E85-8600-196649FEFFB9}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BC769E192-4A87-46D6-9A7C-499C0C6CB307%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="headless-main" />
+            <r
+              uid="{30BCF09D-6759-4527-95EC-FA7FE1A78D37}"
+              p:after="r[@uid='{82379F65-C22E-4535-92FD-2DF7E4800657}']"
+              s:ds="1d17a0a7-620a-42f4-883e-a108cbdecd8a"
+              s:id="{E194B962-0617-4A10-B4DB-2A4D19248C13}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BFB1A27E1-66AB-4866-9A5D-594FD0922775%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="headless-main" />
+            <r
+              uid="{CE1ADC2F-CADE-433C-A7EC-5AE991A72345}"
+              p:after="r[@uid='{30BCF09D-6759-4527-95EC-FA7FE1A78D37}']"
+              s:ds="a0b73267-4b57-4bf1-878d-069682de8ad8"
+              s:id="{85CC2A41-AC6F-4C10-9C2F-44308B48C453}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BA6FF9337-A057-42CC-BD95-9BEDBF2A4CB2%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="headless-main" />
+            <r
+              uid="{DF07D390-39CD-4B14-AED9-0381C10FFB26}"
+              p:after="*[1=2]"
+              s:ds="27d2c52f-eb47-48a2-be44-1ca0691bf832"
+              s:id="{D008D5FE-B27E-419F-889C-115B3D48A114}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BA584234A-F208-4E1F-8B15-51CD02E6B9CD%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="headless-main" />
+          </d>
+        </r>
+    - ID: "1cd91ae6-dbe5-40ef-b819-b1959a8a6903"
+      Hint: Title
+      Value: Home
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260818T161942Z
+    - ID: "4c346442-e859-4efd-89b2-44aedf467d21"
+      Hint: __Valid to
+      Value: 
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Home
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\federico.mujica@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\federico.mujica@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f6375e08-4555-469a-90f8-b6736ee6e5d5"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20260826T063000Z
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T063019Z
+  - Version: 3
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{03F1340D-3D8D-4C5E-8078-7CEC7743E5BC}"
+              p:before="*"
+              s:ds="e0f27837-6f29-46a0-9732-0ea911bdbf87"
+              s:id="{58490557-5582-4B19-9E31-CE6A80F95D93}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B76C28124-4B71-4B12-8D84-3E24CE763352%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+            <r
+              uid="{6F84D2F6-CDB3-44CA-86DF-95D1409045CB}"
+              p:after="r[@uid='{03F1340D-3D8D-4C5E-8078-7CEC7743E5BC}']"
+              s:ds="ea0e6330-5404-4927-ac8e-4dd1c9e03941"
+              s:id="{A41A47A5-D305-4ADC-BFC8-CCB0F301DDCF}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B27BDA35F-C551-4B6D-BE03-95E593D7BA12%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+              s:ph="headless-main" />
+            <r
+              uid="{82379F65-C22E-4535-92FD-2DF7E4800657}"
+              p:after="r[@uid='{6F84D2F6-CDB3-44CA-86DF-95D1409045CB}']"
+              s:ds="9f271992-529c-46d5-9ca0-8d9f6b6b0f13"
+              s:id="{E6D0C7C1-ACFF-4E85-8600-196649FEFFB9}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BC769E192-4A87-46D6-9A7C-499C0C6CB307%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
+              s:ph="headless-main" />
+            <r
+              uid="{30BCF09D-6759-4527-95EC-FA7FE1A78D37}"
+              p:after="r[@uid='{82379F65-C22E-4535-92FD-2DF7E4800657}']"
+              s:ds="1d17a0a7-620a-42f4-883e-a108cbdecd8a"
+              s:id="{E194B962-0617-4A10-B4DB-2A4D19248C13}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BFB1A27E1-66AB-4866-9A5D-594FD0922775%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
+              s:ph="headless-main" />
+            <r
+              uid="{CE1ADC2F-CADE-433C-A7EC-5AE991A72345}"
+              p:after="r[@uid='{30BCF09D-6759-4527-95EC-FA7FE1A78D37}']"
+              s:ds="a0b73267-4b57-4bf1-878d-069682de8ad8"
+              s:id="{85CC2A41-AC6F-4C10-9C2F-44308B48C453}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BA6FF9337-A057-42CC-BD95-9BEDBF2A4CB2%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="headless-main" />
+            <r
+              uid="{DF07D390-39CD-4B14-AED9-0381C10FFB26}"
+              p:after="*[1=2]"
+              s:ds="27d2c52f-eb47-48a2-be44-1ca0691bf832"
+              s:id="{D008D5FE-B27E-419F-889C-115B3D48A114}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BA584234A-F208-4E1F-8B15-51CD02E6B9CD%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="headless-main" />
+          </d>
+        </r>
+    - ID: "1cd91ae6-dbe5-40ef-b819-b1959a8a6903"
+      Hint: Title
+      Value: Home
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260826T070755Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{190B1C84-F1BE-47ED-AA41-F42193D9C8FC}"
+    - ID: "4c346442-e859-4efd-89b2-44aedf467d21"
+      Hint: __Valid to
+      Value: 
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Home
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4190bf5d-6786-441e-b1e8-1de0ba00e184"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: 20260826T070755Z
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T183450Z

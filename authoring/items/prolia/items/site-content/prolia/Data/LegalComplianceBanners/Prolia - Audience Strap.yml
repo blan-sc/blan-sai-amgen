@@ -1,0 +1,34 @@
+﻿---
+ID: "e0f27837-6f29-46a0-9732-0ea911bdbf87"
+Parent: "5fb0ffdf-f986-4a93-a898-7f600be91dab"
+Template: "460f2b72-a839-4a13-8a9e-4c75b93ce1a5"
+Path: "/sitecore/content/product-sites/prolia/Data/LegalComplianceBanners/Prolia - Audience Strap"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260821T210312Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "6c7c427a-4516-40ee-9a91-58961cf2a788"
+      Hint: Title
+      Value: FOR WOMEN WITH OSTEOPOROSIS AFTER MENOPAUSE AT HIGH RISK FOR FRACTURE
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "99e40de3-57e6-4c76-aad8-edce307bf878"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T210312Z

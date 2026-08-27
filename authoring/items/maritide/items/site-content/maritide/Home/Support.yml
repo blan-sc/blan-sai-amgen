@@ -1,0 +1,53 @@
+﻿---
+ID: "6b4e1318-eb6b-4082-911e-e7a956203919"
+Parent: "1db6a9b5-a520-4b26-a856-d2bb30ce4aae"
+Template: "cebd0936-6b37-42b5-b169-369bb1c3c06a"
+Path: "/sitecore/content/product-sites/maritide/Home/Support"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{50AF6EC7-85FD-4B9B-ADF7-1FDE9D9136FE}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 425
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{A33B6A24-0B3A-4A68-B005-46025AB4722D}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "8d281745-31df-41eb-9acc-b8866d3e8eb0"
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "7ce637ed-e1fc-4a86-ac4d-b319b6007e69"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Support and savings
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1cd91ae6-dbe5-40ef-b819-b1959a8a6903"
+      Hint: Title
+      Value: Landing Pages
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260609T204525Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: lp
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "82c11d9f-7173-4bf1-8f6b-868661a466cc"
+    - ID: "ab4bb7b8-5a86-488b-99da-7c7d545dab0b"
+      Hint: ShowInNavigation
+      Value: 0
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T120736Z

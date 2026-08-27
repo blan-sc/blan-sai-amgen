@@ -1,0 +1,23 @@
+﻿---
+ID: "628a29f5-c6fc-447e-b941-de4271249a79"
+Parent: "b4fcf791-1325-46ef-8b9c-38659ac23b52"
+Template: "f9a2b3cb-9532-410b-a181-7cfe190d69e5"
+Path: "/sitecore/content/product-sites/maritide/Data/ProductPricingCards"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T130339Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8b2c1cb0-5e43-4636-a95c-38622bf08de2"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025124Z

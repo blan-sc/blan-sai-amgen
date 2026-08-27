@@ -1,0 +1,23 @@
+﻿---
+ID: "9ce49548-39d5-4414-a36c-098c4616c209"
+Parent: "680b722a-c31e-4ab7-98ec-fa9cd38d442b"
+Template: "4828b260-dc19-4c4f-bf0e-1dd5ae47edcc"
+Path: "/sitecore/content/product-sites/maritide/Data/HeroBannerCarousels/Hero Banner Carousel/Slide 1"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260505T170925Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b84f724b-14a0-4654-aa3b-bc06d53f485e"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025122Z

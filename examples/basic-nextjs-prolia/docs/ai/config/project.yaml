@@ -5,7 +5,8 @@
 # Required fields — agent will ask and create this file if it does not exist.
 
 # XM Cloud site identity
-siteCollection: "prolia"
+# Live tenant is product-sites (same as MariTide). Do not use prolia/prolia.
+siteCollection: "product-sites"
 siteName: "prolia"
 
 # Sitecore SDK used by this repo's React components

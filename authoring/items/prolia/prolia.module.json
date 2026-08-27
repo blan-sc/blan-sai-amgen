@@ -1,0 +1,14 @@
+{
+  "namespace": "Prolia.Content",
+  "dependsOn": ["Main.Templates", "FmcCustomDemo.Project"],
+  "items": {
+    "includes": [
+      {
+        "name": "site-content",
+        "path": "/sitecore/content/product-sites/prolia",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      }
+    ]
+  }
+}

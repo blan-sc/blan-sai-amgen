@@ -1,0 +1,37 @@
+﻿---
+ID: "04a634ec-ca1e-4b5d-be25-0e40848ab8d9"
+Parent: "85c2f0d4-832b-4214-a640-9c68ffb10ca7"
+Template: "c48e0097-5dec-4a99-9780-cc6c5f5ed0db"
+Path: "/sitecore/content/product-sites/prolia/Data/Search Experiences V2/Search Experience V2 Example"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260520T143049Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\federico.mujica@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\federico.mujica@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "48027627-7f17-45b8-aa66-447a560adad0"
+    - ID: "addfff6a-9603-4a73-be75-e21e29e4898f"
+      Hint: SearchIndex
+      Value: "e959d7a8-691a-407c-af00-1d218388c2cb   "
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T201016Z

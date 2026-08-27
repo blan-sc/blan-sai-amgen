@@ -1,0 +1,26 @@
+﻿---
+ID: "66ab32e0-6f13-47ad-ad68-ef66a6a1b9e5"
+Parent: "40094978-e882-4a2e-9725-280081861178"
+Template: "0a12df91-36fc-4579-8dbc-a1d23c13ed74"
+Path: "/sitecore/content/product-sites/maritide/Home/Data/FeatureHighlight"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260409T085810Z
+    - ID: "42bb555a-02bc-4294-ad37-de15225aacf4"
+      Hint: Title
+      Value: FeatureHighlight
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f35fe608-4f2f-489f-b1a8-b72e43435849"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025119Z

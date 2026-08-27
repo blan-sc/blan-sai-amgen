@@ -1,0 +1,23 @@
+﻿---
+ID: "f1c85274-141b-4848-a1c8-d7524f6e1108"
+Parent: "2e64ba0a-ed16-4104-b31b-b23382bdfd67"
+Template: "da3e6ab6-1e72-4582-9ecb-e55e9501c35e"
+Path: "/sitecore/content/product-sites/prolia/Data/IdentityCaptureForms"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260713T154508Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c964ff2c-71fb-4f57-8d9f-9355013364ca"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T201014Z

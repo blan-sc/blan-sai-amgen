@@ -1,0 +1,23 @@
+﻿---
+ID: "de69a252-d0d9-4045-8559-67aabca56b85"
+Parent: "b4fcf791-1325-46ef-8b9c-38659ac23b52"
+Template: "347cd435-a09a-4636-b17e-f00fb5d7907f"
+Path: "/sitecore/content/product-sites/maritide/Data/SearchTypeaheads"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260818T091908Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c407b7b1-2f26-43e4-b0e7-5c8b4541491d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025125Z

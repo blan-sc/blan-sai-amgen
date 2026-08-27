@@ -1,0 +1,49 @@
+﻿---
+ID: "2dd2f157-b2e7-4556-9601-22058db2f79b"
+Parent: "ed6ddfb7-b781-4079-a0ce-276745e1d42a"
+Template: "ebb89bff-86ff-496d-b4f7-57fe722342b6"
+Path: "/sitecore/content/product-sites/maritide/Data/HeroBanners/MariTide - Hero Banner - Demo"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260826T174149Z
+    - ID: "2c186372-9b86-4940-b496-6ae5b5bdac3a"
+      Hint: Subtitle
+      Value: "<p>Once-monthly MariTide® is designed for the long view — two hormone pathways, a cadence that can fit real life, and a conversation to have with your healthcare professional.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "61c5bc1a-453d-4416-8e01-b150cdcfa7b1"
+      Hint: PrimaryLink
+      Value: |
+        <link text="See how MariTide works" anchor="how-it-works" linktype="external" class="" title="" target="_self" querystring="" url="#how-it-works" />
+    - ID: "729698a6-1380-45b1-b348-a464e5f9825a"
+      Hint: HeroImage
+      Value: |
+        <Image src="https://blan-demo-2.sitecoresandbox.cloud/api/public/content/83853-section4-img1?v=f393fa34" dam-id="Ni9seYK_Q5eAzJRcLaQ7YQ" width="1800" height="2400" alt="Two adults walking together along a tree-lined path in natural light" dam-content-type="Image" thumbnailsrc="https://blan-demo-2.sitecoresandbox.cloud/api/gateway/83853/thumbnail" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b103f698-6f40-4d65-b155-0917fddf5323"
+    - ID: "9b4e3888-8311-4996-be31-9bbd656de3d0"
+      Hint: SecondaryLink
+      Value: |
+        <link text="Prepare for your appointment" anchor="resources" linktype="external" class="" title="" target="_self" querystring="" url="#resources" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "c61c7b75-21bd-4b9c-995e-671c9605de14"
+      Hint: Title
+      Value: Progress deserves perspective
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T174149Z

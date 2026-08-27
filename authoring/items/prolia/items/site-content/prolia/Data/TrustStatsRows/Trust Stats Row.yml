@@ -1,0 +1,26 @@
+﻿---
+ID: "90950ee0-45d7-463d-aef0-6b70ca09aad5"
+Parent: "b8a29b0e-d131-4490-a6b7-5cf06f3bc2d8"
+Template: "88376eb8-a0b7-4ffb-aea1-ad143726cfd3"
+Path: "/sitecore/content/product-sites/prolia/Data/TrustStatsRows/Trust Stats Row"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260325T132508Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e56d64a5-1739-4e9a-9cad-cde3696fb66f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "c9f6caf5-6abd-461b-b16c-ac873d4f66b1"
+      Hint: Title
+      Value: Trust Stats Row
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260821T201018Z

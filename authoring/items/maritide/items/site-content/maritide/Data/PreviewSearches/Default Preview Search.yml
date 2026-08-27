@@ -1,0 +1,44 @@
+﻿---
+ID: "df8ab3a4-6053-49f1-b66e-42090685da63"
+Parent: "bd039dfc-39f3-447c-8a08-b5e3ad495e57"
+Template: "9e0a42e1-0d5c-4e7d-9cbd-65b95ae302b0"
+Path: "/sitecore/content/product-sites/maritide/Data/PreviewSearches/Default Preview Search"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260519T100557Z
+    - ID: "3aee0d1d-7b41-4c12-b5ec-d5b04c6964d1"
+      Hint: ResultsPageLink
+      Value: |
+        <link class="" querystring="" id="F6E39FFD-2B7C-40BD-BC53-D98E15D38CB7" anchor="" target="" title="" linktype="internal" text="" url="/product-sites/maritide/Home/Search" />
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\federico.mujica@sitecore.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\federico.mujica@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3030d867-0289-4dbf-a903-d4566cf33b3b"
+    - ID: "a81c69e7-d549-4291-8988-f58910e58210"
+      Hint: SearchPlaceholderText
+      Value: Search...
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\allen.blanton@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260826T025310Z
+    - ID: "daf6a86f-7cf3-4c08-a6aa-0d1695558e15"
+      Hint: SearchLabel
+      Value: Site Search
